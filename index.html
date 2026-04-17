@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENGINE TUNES | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Orbitron:wght@400;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="ignition-screen">
+        <div class="glass-core">
+            <img src="logo.jpg" alt="Logo" class="intro-logo">
+            <div class="gauges-wrapper">
+                <div class="gauge">
+                    <div class="gauge-body">
+                        <div class="gauge-needle" id="rpm-needle"></div>
+                        <div class="gauge-center"></div>
+                    </div>
+                    <p class="gauge-label">RPM x1000</p>
+                </div>
+                <div class="gauge">
+                    <div class="gauge-body">
+                        <div class="gauge-needle" id="speed-needle"></div>
+                        <div class="gauge-center"></div>
+                    </div>
+                    <p class="gauge-label">KM/H</p>
+                </div>
+            </div>
+            <button id="ignite-trigger">START ENGINE</button>
+            <p id="status-text">SYSTEM STANDBY</p>
+        </div>
+    </div>
+
+    <nav>
+        <div class="nav-content">
+            <div class="brand">
+                <img src="logo.jpg" alt="Logo" class="nav-logo-small">
+                <span>ENGINE TUNES</span>
+            </div>
+            <div class="menu">
+                <a href="#about">INFO</a>
+                <a href="#garage">GARAGE</a>
+                <a href="#contact">CONTACT</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-text">
+            <h3 class="cyan-text">Model Specialist</h3>
+            <h1>ENGINE <span class="glow">TUNES</span></h1>
+            <p>9th Grade automotive enthusiast Student | mechanacial design</p>
+        </div>
+    </header>
+
+    <section id="about" class="container">
+        <h2 class="section-tag">01 // PERSONAL INFO</h2>
+        <div class="info-layout">
+            <div class="info-bio">
+                <p class="large-text">
+                    I am a 9th-grade student and a passionate . 
+                    My work focuses on specifically 
+                    creating custom off-road suites and mechanical visualizations.I am an automotive enthusiast.
+                </p>
+            </div>
+            <div class="info-details">
+                <div class="detail-item"><strong>NAME:</strong> Ragunandan.P</div>
+                <div class="detail-item"><strong>AGE:</strong> 14-15 (9th Grade)</div>
+                <div class="detail-item"><strong>SKILLS:</strong>  Mechanical Design</div>
+            </div>
+        </div>
+    </section>
+
+    
+            </div>
+            <div class="card">
+                <div class="card-img"><img src="car.jpg" alt="Fortuner"></div>
+                <div class="card-info">
+                    <h4>New car design</h4>
+                    <p> drawing visualization.</p>
+                </div>
+                </div>
+                <div class="card">
+                <div class="card-img"><img src="customer.jpg" alt=""></div>
+                <div class="card-info">
+                    <h4>New cars</h4>
+                    <p>Suggestion to new car buyers.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2 class="section-tag">03 // CONTACT</h2>
+        <div class="contact-layout">
+            <div class="contact-links">
+                <h3>GET IN TOUCH</h3>
+                <p>Ready to start a 3D project or just want to chat about engines?</p>
+                <div class="c-box"><strong>EMAIL:</strong> ragunandanp18@gmail.com</div>
+               
+            </div>
+            <form class="glass-form">
+                <input type="text" placeholder="Ragunandan.P" required>
+                <input type="email" placeholder="ragunandanp18@gmail.com" required>
+                <textarea placeholder="MESSAGE" rows="4"></textarea>
+                <button type="submit" class="btn-cyan">SEND DATA</button>
+            </form>
+        </div>
+    </section>
+
+    <audio id="engine-sound" preload="auto">
+        <source src="engine.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>

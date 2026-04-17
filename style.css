@@ -1,0 +1,56 @@
+:root {
+    --cyan: #00f2ff;
+    --bg: #050508;
+    --border: rgba(0, 242, 255, 0.3);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: var(--bg); color: #fff; font-family: 'Inter', sans-serif; overflow-x: hidden; scroll-behavior: smooth; }
+
+/* Splash Screen & Gauges (Existing) */
+#ignition-screen { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #000; z-index: 10000; display: flex; justify-content: center; align-items: center; transition: transform 1.2s cubic-bezier(0.8, 0, 0.2, 1); }
+.glass-core { text-align: center; padding: 40px; background: rgba(255,255,255,0.03); border: 1px solid var(--border); border-radius: 20px; backdrop-filter: blur(10px); }
+.intro-logo { width: 140px; border-radius: 50%; border: 1px solid var(--cyan); margin-bottom: 25px; }
+.gauges-wrapper { display: flex; justify-content: center; gap: 30px; margin-bottom: 30px; }
+.gauge-body { width: 100px; height: 50px; background: rgba(255,255,255,0.05); border: 2px solid var(--cyan); border-bottom: none; border-top-left-radius: 100px; border-top-right-radius: 100px; position: relative; }
+.gauge-needle { width: 2px; height: 40px; background: var(--cyan); position: absolute; bottom: 0; left: 50%; transform-origin: bottom center; transform: translateX(-50%) rotate(-90deg); transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+.gauge-center { width: 8px; height: 8px; background: var(--cyan); border-radius: 50%; position: absolute; bottom: -4px; left: 50%; transform: translateX(-50%); }
+.gauge-label { font-family: 'Orbitron'; font-size: 0.5rem; color: var(--cyan); margin-top: 8px; }
+
+/* Layout Sections */
+.container { padding: 100px 10%; }
+.dark { background: #0a0a0f; }
+.section-tag { color: var(--cyan); font-family: 'Syncopate'; font-size: 0.8rem; margin-bottom: 40px; border-bottom: 1px solid var(--border); display: inline-block; }
+
+/* Info Section Styles */
+.info-layout { display: grid; grid-template-columns: 1.5fr 1fr; gap: 50px; }
+.large-text { font-size: 1.5rem; line-height: 1.6; color: #ccc; }
+.info-details { background: rgba(0, 242, 255, 0.05); padding: 30px; border: 1px solid var(--border); border-radius: 10px; }
+.detail-item { margin-bottom: 15px; font-family: 'Orbitron'; font-size: 0.9rem; }
+
+/* Contact Styles */
+.contact-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
+.contact-links h3 { font-family: 'Orbitron'; color: var(--cyan); margin-bottom: 20px; }
+.c-box { background: #111; padding: 15px; border-left: 3px solid var(--cyan); margin-bottom: 10px; font-family: 'Inter'; }
+.glass-form { background: rgba(255,255,255,0.02); padding: 30px; border: 1px solid var(--border); border-radius: 10px; }
+input, textarea { width: 100%; padding: 12px; background: #000; border: 1px solid #333; color: #fff; margin-bottom: 15px; font-family: 'Inter'; }
+.btn-cyan { width: 100%; padding: 15px; background: var(--cyan); border: none; font-family: 'Orbitron'; font-weight: bold; cursor: pointer; transition: 0.3s; }
+.btn-cyan:hover { box-shadow: 0 0 20px var(--cyan); }
+
+/* Navigation & Hero */
+nav { position: fixed; width: 100%; padding: 15px 5%; z-index: 100; background: rgba(0,0,0,0.9); display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); }
+.nav-logo-small { height: 35px; border-radius: 50%; border: 1px solid var(--cyan); margin-right: 10px; }
+.brand { display: flex; align-items: center; font-family: 'Syncopate'; color: var(--cyan); }
+.menu a { color: #fff; text-decoration: none; font-family: 'Orbitron'; font-size: 0.7rem; margin-left: 20px; }
+.hero { height: 100vh; display: flex; align-items: center; padding: 0 10%; background: radial-gradient(circle at center, #111, #000); }
+h1 { font-family: 'Orbitron'; font-size: 4.5rem; }
+.glow { color: var(--cyan); text-shadow: 0 0 15px var(--cyan); }
+
+/* Card Grid */
+.card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+.card { border: 1px solid var(--border); background: #000; overflow: hidden; border-radius: 8px; }
+.card-img { height: 300px; overflow: hidden; }
+.card-img img { width: 100%; height: 100%; object-fit: cover; }
+.card-info { padding: 25px; }
+
+.exit-up { transform: translateY(-100%) !important; }
